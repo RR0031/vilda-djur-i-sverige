@@ -1,0 +1,144 @@
+/* Grundinställningar: font, bakgrund, radavstånd */
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    /* Dekorationsbild enligt krav */
+    background-image: url("images/pattern.png");
+    background-repeat: repeat;
+    background-color: #224466;
+    
+}
+
+/* Struktur */
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+}
+
+header, footer {
+    background-color: #224466;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigationsmeny */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hover i navigationsmenyn */
+nav a:hover {
+    text-decoration: underline;
+    opacity: 0.8;
+}
+
+/* Rubriker: typografi */
+h1, h2, h3, h4 {
+    font-family: 'Trebuchet MS', Verdana, sans-serif;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 4px;
+  margin-top: 10px;
+  background: linear-gradient(to right, #224466, #6b8fb3);
+  border-radius: 4px;
+}
+
+
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 1.9rem;
+    border-bottom: 3px solid #224466;
+    padding-bottom: 5px;
+    margin-top: 40px;
+}
+
+h3 {
+    font-size: 1.4rem;
+    color: #224466;
+}
+
+/* Brödtext */
+p {
+    max-width: 70ch; /* bra läsbarhet */
+    margin-bottom: 15px;
+}
+
+/* Länkar i brödtext */
+main a {
+    color: #224466;
+}
+
+main a:hover {
+    color: #113355;
+    text-decoration: underline;
+}
+
+/* Bilder: ramar, rundade hörn, centrering */
+figure {
+    margin: 20px auto;
+    text-align: center;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Aside: tydlig markerad faktaruta */
+aside {
+    background-color: #c9d6eb;
+    padding: 20px;
+    border-left: 8px solid #224466;
+    margin-top: 40px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+/* Till toppen-länkar */
+a[href="#topp"] {
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Kontakt och footer */
+#kontakt p {
+    font-weight: bold;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
